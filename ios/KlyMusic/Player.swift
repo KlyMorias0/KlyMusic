@@ -206,7 +206,7 @@ private final class AudioTapContext {
 
     private func rebuildFilters(for preset: AudioEQPreset) {
         configuredPreset = preset
-        let bands = preset.bandGainsDB
+        let bands = preset.gainsDB
         lowL = BiquadEQFilter(centerHz: 95, sampleRate: sampleRate, q: 0.8, gainDB: Float(bands.low))
         midL = BiquadEQFilter(centerHz: 1100, sampleRate: sampleRate, q: 0.9, gainDB: Float(bands.mid))
         highL = BiquadEQFilter(centerHz: 7500, sampleRate: sampleRate, q: 0.8, gainDB: Float(bands.high))
